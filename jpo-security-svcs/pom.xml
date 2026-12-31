@@ -19,7 +19,7 @@
 	<properties>
 		<httpclient5.version>5.4.4</httpclient5.version>
 		    <java.version>21</java.version>
-		    <sonar.organization>usdot-jpo-ode-1</sonar.organization>
+		    <sonar.organization>usdot-jpo-ode</sonar.organization>
             <sonar.host.url>https://sonarcloud.io</sonar.host.url>
             <!-- JaCoCo Properties -->
             <jacoco.version>0.8.14</jacoco.version>
@@ -97,6 +97,7 @@
 			<version>3.5.2</version>
             <configuration>
                <!-- <testFailureIgnore>true</testFailureIgnore> -->
+               <argLine>@{argLine}</argLine>
                <enableProcessChecker>all</enableProcessChecker>
                <shutdown>exit</shutdown>
                <systemPropertyVariables>
